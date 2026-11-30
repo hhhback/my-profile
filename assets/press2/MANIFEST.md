@@ -22,3 +22,9 @@
 | zdnet-interview-2022.jpg | ZDNet 2022 인터뷰 | https://image.zdnet.co.kr/2022/05/03/1dc665ae6c8a2e734d5904f09e4b1168.png (og:image of https://zdnet.co.kr/view/?no=20220503174857) | 기사 대표 이미지(추천 모델 평가 지표 화면, ZDNet 워터마크) | 640x345 | 인터뷰 기사에 실린 평가 지표 대시보드 |
 | factory-hack-2020.jpg | Factory Hack Korea 대상 (2020-02) | https://image.fnnews.com/resource/media/image/2020/02/19/202002191532473017_e.jpg (og:image of https://www.fnnews.com/news/202002191531547717) | 파이낸셜뉴스 보도 사진 | 567x298 | 제1회 팩토리핵 코리아 대회장 전경 |
 | place-agent-ux-1.jpg | 플레이스 에이전트 (2026-09) | https://cphoto.asiae.co.kr/listimglink/1/2026091714020432551_1789621324.png | 네이트 전재본 alt "네이버 제공", 매일일보 캡션 "사진=네이버" | 745x537 | AI 플레이스 에이전트 대화 첫 화면과 추천 답변(폰 2대) |
+
+## 2026-11-30 LINE PLACE (일본)
+
+| 파일 | 서비스 | 출처 URL | 캡션/크레딧 | 크기(px) | 내용 |
+|---|---|---|---|---|---|
+| line-place-2021-1.jpg | LINE PLACE 리뉴얼 (2021-09) | https://www.lycbiz.com/jp/news/other/20210903 (LINE 공식 보도자료 본문 이미지 main1) | alt "LINE PLACE _01" | 1120x560 | "私の行きたいが見つかる LINE PLACE" 리뉴얼 오픈 메인 이미지 |
